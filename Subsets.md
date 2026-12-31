@@ -55,7 +55,7 @@ class Solution {
     public ArrayList<ArrayList<Integer>> subsets(int arr[]) {
         // code here
         int n = arr.length;
-        int m = 1<<n;
+        int m = 1<<n; // 2 power n
         ArrayList<ArrayList<Integer>> ans = new ArrayList<>();
         for(int i = 0;i<m;i++){
             ArrayList<Integer> a = new ArrayList<>();
