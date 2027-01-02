@@ -43,6 +43,7 @@ n = 1
 
 ```java
 class Solution {
+    // Using Dynamic Programming
     static int[] dp;
     static int fibo(int n){
         if(n<=1) return n;
@@ -52,7 +53,7 @@ class Solution {
         return ans;
     }
     static int nthFibonacci(int n) {
-        dp = new int[n+1];
+        dp = new int[n+1]; // Idx 0 to n
         return fibo(n);
     }
 }
